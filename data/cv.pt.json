@@ -78,9 +78,10 @@
       "description": "Contribuição para a plataforma central de vendas do Grupo VW, que atende concessionárias em mais de 28 países para as marcas Audi, VW, Skoda, Seat, Cupra e Porsche.",
       "bullets": [
         "2 anos na equipe SFO1: Stocklist, Add-Ons, Buildability & Actuality Check, Salesperson Management, Performance Board, Vehicle Management, Contract Broker, Sales Folder",
-        "Mais de 2 anos na equipe SFO4 (em andamento): Multi-Currency, Special Tax, Porsche Vehicle Integration, DocFlow Integration, Selections, Datahub",
-        "Mais de ½ ano na equipe SWP (em andamento): aplicação legada de vendas na Itália – correção de bugs, funcionalidades de segurança e regulatórias, manutenção até a migração em 2027",
-        "Mais de 2 anos no Technical Architecture Team (em andamento): equipe interdomínios que define a arquitetura geral do sistema"
+        "Mais de 3 anos na equipe SFO4 (em andamento): Multi-Currency, Special Tax, Porsche Vehicle Integration, DocFlow Integration, Selections, Datahub",
+        "Mais de 1½ ano na equipe SWP (em andamento): aplicação legada de vendas na Itália – correção de bugs, funcionalidades de segurança e regulatórias, manutenção até a migração em 2027",
+        "Mais de 3 anos no Technical Architecture Team (em andamento): equipe interdomínios que define a arquitetura geral do sistema",
+        "Equipe virtual FDE (em andamento, desde 12/2026): Forward Deployed Engineering – desenvolvimento de IA e capacitação em IA para as equipes do VU3"
       ],
       "technologies": ["Angular", "Java", "Spring Boot", "Oracle SQL", "Redis", "Solr", "SOAP", "REST API", "AWS"]
     },
